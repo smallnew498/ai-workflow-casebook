@@ -69,7 +69,7 @@ templates/ai-vs-human-sample.md  对比样本留存规范
 - 博客站点 `posts.js`：建站教程全文、7 个坑、《意象直构》8 节结构与 13 条参考文献、about 自述；
 - 站点 `llm-app-dev.html`：独立长页面（11 章、9 张表、侧边目录）及「为什么单独做一个页面」的形态理由；
 - WorkBuddy 资料库中的《大模型应用开发_知识精讲》《复习题全解析》等结构化文档，作为同主题不同形态的旁证；
-- 配套 repo：[blog-as-portfolio](../blog-as-portfolio/)（建站决策记录与四篇内容索引）。
+- 配套 repo：[blog-as-portfolio](https://github.com/smallnew498/blog-as-portfolio)（建站决策记录与四篇内容索引）。
 
 站点材料能证明「做过什么、怎么判断的」，但**不能证明哪一步由 AI 参与**——这一项只有本人知道，见各案例末尾的 `[待补]`。
 

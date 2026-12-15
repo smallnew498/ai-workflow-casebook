@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html data-page-node-id="3BPupy3oEkTG8r7cakuZ3a" lang="zh-CN">
+<head data-page-node-id="GL9Xrn5ptz9I4E53j8ehpO">
+<script data-page-node-id="gTFtVNjou7ljv38htw1sFV" src="/page/page_comm/inject.js"></script>
+<meta data-page-node-id="KUmzYvsdnPpmKymeRr6hLp" charset="UTF-8">
+<meta data-page-node-id="mW6kfQEmdU7TjWqFmvdVZV" content="width=device-width, initial-scale=1.0" name="viewport">
+<title data-page-node-id="LDJ0NjzbDJYykntHDiUqHM" data-pnid-children="S1vTMPVBsQWnHfIbdlRuSB">大模型应用开发的基本功 · 知识体系梳理</title>
+<style data-page-node-id="b0Q6TY2d2Gmk0H3D2CDdVS" data-pnid-children="hlveB4oo5r4gd6QlgOog1z">
+  :root{
+    --bg:#f6f8fc; --card:#ffffff; --ink:#1f2937; --muted:#6b7280;
+    --line:#e5e9f2; --accent:#4f46e5; --accent2:#0ea5e9; --warm:#f59e0b;
+    --shadow:0 4px 20px rgba(30,41,59,.07); --radius:14px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    line-height:1.75;font-size:15px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 80px}
+  header{background:linear-gradient(120deg,#4338ca,#0ea5e9);color:#fff;padding:42px 20px 36px;
+    border-radius:0 0 24px 24px;margin-bottom:26px}
+  header .inner{max-width:1100px;margin:0 auto}
+  header h1{margin:0 0 8px;font-size:28px;letter-spacing:.5px}
+  header p{margin:4px 0;opacity:.92;font-size:15px}
+  .tag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);
+    padding:2px 10px;border-radius:99px;font-size:12px;margin:8px 6px 0 0}
+  .layout{display:grid;grid-template-columns:220px 1fr;gap:26px;align-items:start}
+  nav{position:sticky;top:16px;background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);font-size:13.5px}
+  nav h3{margin:0 0 10px;font-size:13px;color:var(--muted);letter-spacing:1px}
+  nav a{display:block;color:var(--ink);text-decoration:none;padding:7px 9px;border-radius:8px;margin:2px 0}
+  nav a:hover{background:#eef2ff;color:var(--accent)}
+  nav .sep{border-top:1px dashed var(--line);margin:10px 0}
+  section{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px 26px;margin-bottom:20px;box-shadow:var(--shadow)}
+  section h2{font-size:20px;margin:0 0 4px;display:flex;align-items:center;gap:10px}
+  .num{background:var(--accent);color:#fff;width:30px;height:30px;border-radius:9px;
+    display:inline-flex;align-items:center;justify-content:center;font-size:15px;flex:none}
+  .essence{background:linear-gradient(90deg,#eef2ff,#f0f9ff);border-left:4px solid var(--accent);
+    padding:12px 16px;border-radius:8px;margin:14px 0 18px;font-size:15px}
+  .essence b{color:var(--accent)}
+  h3.sub{font-size:15px;margin:22px 0 8px;color:var(--accent2)}
+  p{margin:8px 0}
+  table{width:100%;border-collapse:collapse;margin:10px 0 4px;font-size:14px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:#f3f5fb;color:#334155;font-weight:600;width:22%}
+  tr:nth-child(even) td{background:#fafbfe}
+  code{background:#f1f3f9;color:#b91c1c;padding:1px 5px;border-radius:5px;font-size:13px;
+    font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+  .tip{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px 16px;margin:16px 0 0;font-size:14px}
+  .warn{background:#fef2f2;border:1px solid #fecaca;border-radius:10px;padding:12px 16px;margin:14px 0;font-size:14px}
+  .flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0;font-size:13px}
+  .flow span{background:#eef2ff;color:#3730a3;border:1px solid #c7d2fe;padding:5px 10px;border-radius:8px;white-space:nowrap}
+  .flow i{color:var(--muted);font-style:normal}
+  footer{text-align:center;color:var(--muted);font-size:12px;margin-top:36px}
+  @media(max-width:820px){.layout{grid-template-columns:1fr}nav{position:static}header h1{font-size:22px}}
+</style>
+</head>
+<body data-page-node-id="vU6FEgFFrHQy81rRiyGFHz">
+<header data-page-node-id="nHAqSskMs9gZNqDsWRcBt5"><div data-page-node-id="CQOjL5LJpHm8MYP3rxYA1n" class="inner">
+  <h1 data-page-node-id="ECWmV9s6NObYw9QbyboUF8"><!--pnid:F9IvPyOR8y0lqXCAJkbhqH-->大模型应用开发的基本功</h1>
+  <p data-page-node-id="oFnfYeymew8rTxhXAwmnmi"><!--pnid:U84pXtbtmCTHDXKFJ9ZHTD-->从一条请求链路出发，梳理 Python 后端、模型 API、Prompt、RAG 与工程能力这些真正的基本功，以及每个概念究竟在解决什么问题。</p>
+  <p data-page-node-id="2xtWHnM1QP5B3s2fjRuY15" style="opacity:.8; font-size:13px"><!--pnid:2LPFxY37jbFNXnOaPxtRHY-->本文视角：不谈训练模型，只谈应用层——怎样把模型能力做成能上线、能控成本、能维护的服务。</p>
+  <div data-page-node-id="1dEDUxjW8egeoHWb6XQIVW">
+    <span data-page-node-id="NsNC4mPBxlbxUpGAMEORSS" class="tag"><!--pnid:jI0VPFdVmnlwLYKT4zAY7Z-->Python 后端</span><span data-page-node-id="WmANekFwhvROhvXq23F3zp" class="tag"><!--pnid:3xxDk7miD4d05WvMMH4ysg-->大模型 API</span><span data-page-node-id="mhZkCA00g4QOmqxqUFeW8P" class="tag"><!--pnid:Oyvw5NMmLahulhIeWIQBe3-->Prompt 工程</span>
+    <span data-page-node-id="RfOm3GMxpONRv6aFG5ZYIP" class="tag"><!--pnid:BJXty00OvSv9LkZCLDd63j-->RAG</span><span data-page-node-id="WnzX8pAd1coZZlAL7M0cx2" class="tag"><!--pnid:I6622KlZe2vAcbhaY7q0ic-->工程部署</span><span data-page-node-id="KaSd2UkU98deXWZctJYdDS" class="tag"><!--pnid:cUfKnWxeHnFwnycwonKWmp-->微调 / Agent / 评测</span>
+  </div>
+</div></header>
+
+<div data-page-node-id="LT4MLJFkwjvR9aNjcv95pb" class="wrap">
+<div data-page-node-id="eHztwCfWS78A3wSngGairo" class="layout">
+<nav data-page-node-id="CCEKfI9IQt3YjGxQ5b9zqu">
+  <h3 data-page-node-id="4eAFDYqvwJuh9ZEWuhSGOx"><!--pnid:gCOW43x3nFWnOcUnXIr2co-->目录</h3>
+  <a data-page-node-id="FgWm1Vms5BFu1YqgW6LVdG" href="#s0"><!--pnid:MVCcHdkmctlgkA89uZRhLw-->先懂全局：一条请求链路</a>
+  <a data-page-node-id="stsD66bOHRV25bjTqFetKJ" href="#s1"><!--pnid:Nxqx4xv8WIxq7YfPiwS81t-->一、Python 后端基础</a>
+  <a data-page-node-id="VOA3DEBlWCYhCDa2uNTtlz" href="#s2"><!--pnid:8d9iF2xxCrYM9SQfgNRZzo-->二、大模型 API</a>
+  <a data-page-node-id="dksnlkkV1nM7vl7iJGbK3i" href="#s3"><!--pnid:hL3oy5SUgoSDffZDyTJB3K-->三、Prompt 工程</a>
+  <a data-page-node-id="vIhDFuZyulhBemjShbDFZC" href="#s4"><!--pnid:q6gSVAHwKBoElBNBZWNInH-->四、RAG 检索增强生成</a>
+  <a data-page-node-id="vZLKvEDprPXOLdyhD1mPui" href="#s5"><!--pnid:nqtmOPgLQNkXrUEchF34Ao-->五、工程能力（上线）</a>
+  <a data-page-node-id="eIPSEdpbw32cQSVBLZiO06" href="#s6"><!--pnid:kuxLNyaOje9b8xxVmflxSV-->六、把基本功串成项目</a>
+  <div data-page-node-id="Vvc5PJTkZC1AmgrzDtyVVM" class="sep"></div>
+  <h3 data-page-node-id="VAj3lPssMOgvgCiDme51LY"><!--pnid:2huSBFULzCydEyV7RG7TGe-->进阶与延伸</h3>
+  <a data-page-node-id="hLVOHE5ARhjmwtS7ka0U8a" href="#s7"><!--pnid:AHS3NA2Kj1vFiN7ZLQ9MwA-->七、微调 Fine-tuning</a>
+  <a data-page-node-id="71SceqAhZuuQgrVEkWP6HV" href="#s8"><!--pnid:0EXGOeUeLeFLSlLm54sq5P-->八、Agent 智能体</a>
+  <a data-page-node-id="bo9AkcgNYo9QUWIZpxftlO" href="#s9"><!--pnid:diNuQUHP23bVdZKU8vFNJ8-->九、评测 Evaluation</a>
+  <div data-page-node-id="l0jw8vrOEPaIV4MF9M9qFQ" class="sep"></div>
+  <a data-page-node-id="eILYxOx1bXPjWP12TzlZes" href="#s10"><!--pnid:SH5lR8FyJiLDivGpC6jFaD-->一条学习路径</a>
+</nav>
+
+<main data-page-node-id="uo2GDe4iJ20ih3zVsvUiCD">
+<section data-page-node-id="b3igvg7ao6C4vdLBoMdXfR" id="s0">
+  <h2 data-page-node-id="KOBMWPDwv5iR2GYo6LJbR5"><span data-page-node-id="AESfTjyiMLAidOjio7dxRp" class="num"><!--pnid:Q67lwWHqBhWL2pxFd9Fvuw-->◎</span><!--pnid:iC4iRomTah4IVtpXwgyCjw-->先懂全局：一条请求链路</h2>
+  <div data-page-node-id="4Ak1ztuRHbDVyQSRXimi6w" class="essence"><b data-page-node-id="jnLuxhdi4oIUkmHItv2WPK"><!--pnid:WfARXo3wKVNHHdggENpYP2-->一句话本质：</b><!--pnid:W7ThPPPo3Yb7pcdzRPN2yx-->一个大模型应用，本质是一条「用户 → 应用后端 → 大模型 API → 返回给用户」的数据流水线。开发所需的各项知识，就是在给这条链路的每一段补能力。</div>
+  <div data-page-node-id="vWAVimVmeD396lIY3mZYNj" class="flow">
+    <span data-page-node-id="EekZvsJdfmrNBuwB86OsHB"><!--pnid:HxvVQRj749ArD5M6q1kuBI-->用户提问</span><i data-page-node-id="IoVxMuzpxkuTGhMdjXpXVR"><!--pnid:nGQVeNdW95uJR2GKOOu4VP-->→</i><span data-page-node-id="hNFlCZCQSU1izJ4mNvcoQo"><!--pnid:pwEfkAAEG7HySlbuidElJJ-->应用后端（Python）</span><i data-page-node-id="J4PH1HV2AUK0RfetvZVRvf"><!--pnid:vdgXrjTlpeBtpdxjr12dpU-->→</i><span data-page-node-id="m8psdxGb5wry9LvcEwQYgz"><!--pnid:qSxbllA5YDHfvcan8TrTMv-->拼 Prompt / 检索知识</span><i data-page-node-id="XrJIBMDSAtFPkGUduAZUam"><!--pnid:uzQCILvk4dvUqTQyh62vYH-->→</i><span data-page-node-id="bwKUpWYiCLFhn1mpi2wh5z"><!--pnid:O3m2MxU6THugnrS4Lmv7kN-->调用大模型 API</span><i data-page-node-id="jZ1LwakcqxfbRKfSimk3xh"><!--pnid:GBMn6PE2HWXrlHD0fcP5Ec-->→</i><span data-page-node-id="zb8zqXJvmXJFiC9N8AX1oj"><!--pnid:Spxa7wCfuKa8H5uVMlVQmj-->结果加工</span><i data-page-node-id="dG28Ths7dDYTvLW683U3cl"><!--pnid:NNQ963xGZqosJ4Q8SKZmAH-->→</i><span data-page-node-id="myYXim99KsWGVaLwFpGvyT"><!--pnid:GPtDiOZGXA3SWzpN70tkcS-->返回用户</span>
+  </div>
+  <p data-page-node-id="psUAvqcPQxc3oU0m1SuTb4"><!--pnid:AeswStJMV35or0QlMm1tLs-->所谓基本功，就是把这条链路的每一段都摸清楚，并且能独立做到：<b data-page-node-id="rpXwWYvYk7e0nH3P4UJqJM"><!--pnid:nXKseMipSs0nCiQmY4ZVss-->跑通、查错、控制成本、部署上线</b><!--pnid:GxSYnfrR1Gl1FLYtdvmtUK-->。真正的掌握不是能复述概念，而是遇到问题时能判断故障出在链路的哪一段、该动哪个旋钮。下面的章节按链路顺序展开。</p>
+</section>
+
+<section data-page-node-id="27pR5mPNsLkUY0jXCsHVdZ" id="s1">
+  <h2 data-page-node-id="MqOHXBDiXyKptRQOuD8vgi"><span data-page-node-id="p9tm9PEZT35xPX2htAUrx6" class="num"><!--pnid:xe6kTs5Qg9a6nDGzhxOgY9-->1</span><!--pnid:2dTgZahBHR9BJBCZI5Hztf-->Python 后端基础</h2>
+  <div data-page-node-id="hgSXxX0sd2Yk7jOfMQtMKY" class="essence"><b data-page-node-id="FEt5CGNdXBbfxjOVdq42ah"><!--pnid:7ehLB6uWmVex1rhDltewDa-->一句话本质：</b><!--pnid:HvgwER5oYi9rM5QhQUh94B-->Python 用来写链路中间的那个后端。基本功不在于背语法，而在于能写出一个可被稳定调用、出错能排查的 HTTP 接口。</div>
+  <h3 data-page-node-id="JbXcy47IdtW0TQvufRvtH9" class="sub"><!--pnid:2MVslFhDVGQphNMdu2eH8m-->根本知识</h3>
+  <p data-page-node-id="Xj148ia4uuOWqjDnCrrsT6"><!--pnid:CTKmmCoWAyi3MAQKU4LoRT-->大模型应用不是一个聊天窗口，而是一个 Web 服务：别人通过网络发来请求，程序处理后返回 JSON。因为大模型「思考」很慢（几秒到几十秒），所以必须理解<b data-page-node-id="qqwy3IbXOrksl2jmWzQl8F"><!--pnid:6ExKZZSngNXsW3xhq54XZe-->异步</b><!--pnid:RJnkCaxTHPFCjJRlVRO2K5-->，否则一个慢请求会把整个服务堵死。而线上环境充满意外——超时、限流、格式错误——没有<b data-page-node-id="OOWu5SVbFtyR5ZYGgNPE2v"><!--pnid:GcxuXYz900ipCOfBwyo79j-->异常处理</b><!--pnid:nKrPhZd36BD5Lzlmx5CQwD-->，一个坏请求就能让服务崩溃。</p>
+  <h3 data-page-node-id="RedBGZ1KfHooT7HWMn0Hel" class="sub"><!--pnid:XuJDr0PuVNLZ1Ubb7xKdqE-->专业名词</h3>
+  <table data-page-node-id="P52rK2pAdjIbWBf6YaHDan">
+    <tr data-page-node-id="2fb1ZDHxzzRTHXyZbOQ2iO"><th data-page-node-id="tB4KGw1HtI43Yjq7EmJOSh"><!--pnid:CkLPbU9L7qAH0LNRyI57wW-->HTTP 接口</th><td data-page-node-id="TRmfMcecdJSIrMlB5QkjY0"><!--pnid:COjVcoGxk9O2X2p1J1hAfi-->客户端与服务器通信的约定：常见方法 <code data-page-node-id="cleyf1vIv5lHE42hnRIIQS" data-pnid-children="VflSKwYzdunB70iaCpJBOk">GET</code><!--pnid:WOBtTlVCRm8XEtu7b1cnfA-->（取数据）、<code data-page-node-id="wAwUGhEEv60t1CYLxMk3qw" data-pnid-children="fcdXPsBOFcHTLpm1IQeGrn">POST</code><!--pnid:r4Alt9clpLDzF8KaZYqlll-->（提交数据），状态码如 <code data-page-node-id="xeGLa58Q8pOxEuPOcs4BSa" data-pnid-children="UKPw7hTuWmya6WkXFsQlKI">200</code><!--pnid:f1iCEvbPQDPX9X9iJN8OyO--> 成功、<code data-page-node-id="W5Q3p7kEHGw9HLLns8i75F" data-pnid-children="jmVTLnoKf9sGkCtWGJVdIP">404</code><!--pnid:0XGnvPLxakeLP7oMFE83w9--> 找不到、<code data-page-node-id="X3iAmGkN4hXCcLGIM7LWuz" data-pnid-children="dLnbPeuoFrasB8wCHwBMoN">500</code><!--pnid:WDrFpJMm1rOCpuz3hCCNWi--> 服务器错误。应用后端就是暴露一个网址让别人来调用。</td></tr>
+    <tr data-page-node-id="XL9Whbuqna7cYHQNwQrRat"><th data-page-node-id="XO0IHJT0mNhWsqM2ZuHSlM"><!--pnid:VbVYMuqeTIxXqmpMfnt3f4-->JSON</th><td data-page-node-id="JLfDv4YBND5gyBV5YofqBR"><!--pnid:Y2AkTmfUbhQZckgVWWf6J5-->轻量级数据交换格式，形如 <code data-page-node-id="5xBIPmJmDTM3GuiZCfTmez" data-pnid-children="UjIdEG32E614cV5Zkygljz">{"role": "user", "content": "你好"}</code><!--pnid:Lo2iwah0JtQMS4zR4mzoh4-->。它是 API 之间传数据的「通用语言」，大模型 API 的请求和响应基本都是 JSON。</td></tr>
+    <tr data-page-node-id="6BziR8Gt1wY4WbCrRay9z1"><th data-page-node-id="HRejUhKC0fbUIXHpSFi2NH"><!--pnid:OWZYWtvkQbx9ZmIxnYiO9O-->异步请求</th><td data-page-node-id="odibLVgyOdhHvLYg2LjpAP"><!--pnid:XguPueu7EJ3uFYAbBpusKX-->用 <code data-page-node-id="U834RTu8uybrvEqvcFpdUD" data-pnid-children="7HbeOb1BsKGSp9QybuGNKA">async/await</code><!--pnid:dOCTvcbZTMlgFqeX27wPme--> 写法：等待模型返回时，程序不傻等，而是去处理别的请求。对慢速 I/O（网络、数据库、模型调用）至关重要，直接决定并发能力。</td></tr>
+    <tr data-page-node-id="3E5UWJoiLOwPLa36hXiXSl"><th data-page-node-id="VF4iNP9eVs9Orrv7Fkl6eA"><!--pnid:KomypG9i7YjUHokjVYq3Jf-->异常处理</th><td data-page-node-id="KZ7P4eQXHUS9al7QhHLTK9"><code data-page-node-id="YwTZOf47BNpTm2ZKSSmhYr" data-pnid-children="HzAr1oFnDVm2wRsgzqohGW">try / except / finally</code><!--pnid:527TSGvaGrcSbhPnjKIpiS-->：把可能出错的代码包起来，出错时兜底（重试、返回友好提示、记日志），而不是让整个进程崩掉。</td></tr>
+    <tr data-page-node-id="EBWatDOxDpfP2tX5SiLZCm"><th data-page-node-id="MERKldIV4qCJ1iwOrvH3xp"><!--pnid:oqRvImcJ2Jv2r0uaGdQR01-->报错堆栈（Traceback）</th><td data-page-node-id="bCrwvbQpoNunBEqtpotpmn"><!--pnid:WwVtwfGgvtMe5cICvd5GsC-->Python 报错时打印的调用链，从最外层一路定位到出错的那一行。<b data-page-node-id="wgLldjpQGwnmMs4Jw0KKuc"><!--pnid:IZDm73XQ6SVWsbCu8ETDpa-->实践标准</b><!--pnid:vHrmkuZnH0rYqM2yWg3TER-->：面对一段堆栈，能定位到「该改哪一行」——这是能用与只会复制粘贴的分水岭。</td></tr>
+  </table>
+</section>
+
+<section data-page-node-id="oJe4AxeYCwLFJZWEvPodMP" id="s2">
+  <h2 data-page-node-id="LHjUYRIofCIW96QnUJ7sNn"><span data-page-node-id="82OYtT1MBbldpKXQLv5dkt" class="num"><!--pnid:oeZhsg9jivbm0cc8iHQpHK-->2</span><!--pnid:twLhwPuLbrmkmgK0QufYf8-->大模型 API</h2>
+  <div data-page-node-id="7kHcsvB3nuiHyq3QCVh3iD" class="essence"><b data-page-node-id="hBIVXrFF0PvZF9Mcr915wS"><!--pnid:Fu22gIT6v8CEifxQDcvwvj-->一句话本质：</b><!--pnid:7wCRbVDI97bGwAEcbeagnG-->应用层不训练模型，而是调用模型——按 token 租用算力。每一次调用都有成本，所以参数与计费必须心里有数。</div>
+  <h3 data-page-node-id="pnbCx2PJov5CNXMyd3UOSk" class="sub"><!--pnid:2onVRhT5reohetAGFZxfB5-->根本知识</h3>
+  <p data-page-node-id="Q4AgEQ2sixJxJT379Uxa2U"><!--pnid:sHIn6z0j79nRVuafFxlp5R-->调用模型就是发一个 HTTP 请求：把 <code data-page-node-id="usnGNYPwEWrrXH7L1Yqoug" data-pnid-children="oBuu9L73jApOyFxASy4dl2">messages</code><!--pnid:zNdeJS6cOqtSUVBvRyHpJ0--> 数组（含系统设定和对话历史）发过去，拿回模型生成的内容。模型有几个「旋钮」：<b data-page-node-id="gExUIeX9oahT8cmxGl6a2J"><!--pnid:bqsQYhwOipd5eaFMEuUhCn-->温度</b><!--pnid:Dwa5nAClJtbkWYEjAFQxV7-->控制随机性，<b data-page-node-id="sCnEFz6scwuAPJ0ZCYhyNd"><!--pnid:8TvNWk7IKI97KlB9ZNBbqh-->上下文窗口</b><!--pnid:Fq6nKkQzexd4deGdV9m4iF-->限制一次能塞多少内容，<b data-page-node-id="UZH3EWyrljwwUnko8NhUau"><!--pnid:3nqGfL5o2EyipyzlxkZvdS-->流式输出</b><!--pnid:WK6jBbhqdQGNqmcVbMf6k6-->决定是等全部生成完还是边生成边返回。这些不是可选项，而是日常调试中最常动的旋钮。</p>
+  <h3 data-page-node-id="uZ44VCZRR7Sszr0xm668mS" class="sub"><!--pnid:tWoKttyhh6JgFHMDNMqoH5-->专业名词</h3>
+  <table data-page-node-id="Q2WBA7HfL8UsORi5pz3v1z">
+    <tr data-page-node-id="xjGMbj586PXuJE2S8JFbbJ"><th data-page-node-id="mQhJTTXVfmyt0QNJs7Gr45"><!--pnid:L2xTL9upzNzUMK4oDroqM9-->OpenAI 风格接口</th><td data-page-node-id="XT18BGrfcGxQ5tdkqpzmBG"><!--pnid:rzBtH6vkGYTy9tbIWrbddW-->以 <code data-page-node-id="KBlxkmnI6Q7YxFJpiwQiXt" data-pnid-children="rVn9uHY6U8HK05ZBbejtHt">/v1/chat/completions</code><!--pnid:jzZGFArmyXSVzFN5fcGPir--> 为代表的一套 API 约定：<code data-page-node-id="tkURMV3EH5l4621Wwv2SGg" data-pnid-children="dXF1zPa2G8tYwQ4x58fCyP">messages</code><!--pnid:fCZBb9QlqkM5yK48BTydm3--> 数组、<code data-page-node-id="DAyYlG0QruzgogqTNYqmil" data-pnid-children="PKKlGJUqquGHwSdq5HgQzX">role</code><!--pnid:Ici8pN1dbBPSQNeKPCYrE3--> 分 <code data-page-node-id="VfTtvcx6pe9eVZqaUFo7vL" data-pnid-children="u7jVAue2q7UVQuxCzeM0kN">system/user/assistant</code><!--pnid:ts4DhlwPfcJN2M8dcwLS0v-->。它已是行业事实标准，学会一套就能迁移到大多数平台。</td></tr>
+    <tr data-page-node-id="6iOotDoKgl9CRlf1MIF6Hs"><th data-page-node-id="q7TaaRMaf83xVPStpnWrRz"><!--pnid:OPRe0ifpgHEqRDtcX3Qg3s-->国产模型接口</th><td data-page-node-id="eolbEOWv0RW95IWnYtFInB"><!--pnid:rvOFQz4WsuvXVsdQWWLXy6-->通义千问、DeepSeek、豆包、智谱 GLM 等的 API，大多兼容 OpenAI 格式（只改 base_url 和模型名即可切换）。掌握标准格式 = 能快速换模型、比价、做容灾。</td></tr>
+    <tr data-page-node-id="CiC0yRcXgs9cMyDCX4E34k"><th data-page-node-id="khL93mRqvbrb7Za2LyYdCp"><!--pnid:DK07T0E042Ym3VSSX9FDFG-->流式输出（Streaming）</th><td data-page-node-id="6LboboZBLFcoMsdTjDazH1"><!--pnid:BjsgPcLPBWNgaiKVcNo3PL-->基于 SSE：模型边生成边把 token 推回来，用户马上看到字一个个蹦出来，而不是盯着空屏等十几秒。体感差异巨大，生产环境几乎必开。</td></tr>
+    <tr data-page-node-id="agX94yTtgjDIbzPYQuoqAv"><th data-page-node-id="yIiYxWln6bfRxZcPDg3Xjl"><!--pnid:hZXe3gdpMvMYyvGkZXwNKP-->上下文窗口（Context Window）</th><td data-page-node-id="rGwvl8qX2BPQxtQp1MuXWX"><!--pnid:Ezrg72uTOYnZxq8F4N6wQZ-->模型一次能「看见」的最大 token 数（输入 + 输出之和），如 8K/32K/128K。超了会被截断或报错——这是 RAG 为什么要切分文档的根本原因。</td></tr>
+    <tr data-page-node-id="w9SZTgT6sKzp2jCC43UQlT"><th data-page-node-id="Yuh19CHvsTyq765e6kMCbb"><!--pnid:ozdywtgQQmQYwxySoIbSwh-->Token 计费</th><td data-page-node-id="2af3U6jIlUPlQ4jt8FSILR"><!--pnid:UFn5U5SOoVlrwAbuTSEhQA-->按输入/输出 token 数量收费，输入输出单价通常不同（输出更贵）。中文一般 1 个汉字 ≈ 1~2 个 token，具体看模型。<b data-page-node-id="EldatjDa7w2Ounpso4E57L"><!--pnid:kUqu7lEWbGtZf80es9DRky-->实践标准</b><!--pnid:FgCqvN06Q7bOvRQagRtLow-->：随便一次调用，能估出它花了几分钱——没有这个意识，成本优化无从谈起。</td></tr>
+    <tr data-page-node-id="vqARw3NmI72wUyWJAzeQZa"><th data-page-node-id="qnV3KhWMKoEX4PbXh7plaM"><!--pnid:Rs1fUNpK7frSALmxXXhtis-->温度参数（temperature）</th><td data-page-node-id="WzwRlWOdytyU5uynqaWjsr"><!--pnid:fhLWwruY5E6HTOSFBgInXJ-->通常 0~2。越接近 0 越确定、保守、可复现；越高越随机、发散、有创意。写文案可调高，做客服/抽取要调低甚至设 0。</td></tr>
+    <tr data-page-node-id="YriDju8TJDkxdEU5lWk3Fh"><th data-page-node-id="M4SNuu6V4CMotEreqOl5xz"><!--pnid:3y7kNJXqdyc4aaqa2CEgyM-->System Prompt</th><td data-page-node-id="fzv2kZQ9qtySIbniOphKPJ"><!--pnid:X83Z7SuaqHTMRXWiNsRJTe-->系统消息：设定模型身份、规则、输出格式、边界，优先级高于用户消息。相当于给模型戴上一个「隐形遥控器」，是控制行为最有效的杠杆之一。</td></tr>
+  </table>
+  <div data-page-node-id="CJ0c2eiIQVZuVtcD3r6Hky" class="tip"><!--pnid:0n84MbvkLZp3OdIEuUDPm9-->💡 API 调用三件套：<b data-page-node-id="9D5ydXkCzBl4LoqkPa1q97"><!--pnid:aawwGQrAAmxdsKYhyRM3RS-->messages（说什么）+ temperature（怎么答）+ 计费意识（花多少钱）</b><!--pnid:OSUbTbkYBMqKJsvZGaLUuL-->。接口兼容带来的直接好处是：换模型往往只需改配置项，也便于比价与容灾。</div>
+</section>
+
+<section data-page-node-id="xBjhMCgPk4uIZuYinei2tD" id="s3">
+  <h2 data-page-node-id="1MLe7apz5I96hVWrwZFOUm"><span data-page-node-id="nshG1vpV3CNkCtgqw6LRAI" class="num"><!--pnid:5NjYkArytuNdUCCnbHfeyj-->3</span><!--pnid:PfcyQXpLjvSLXMxwLhVCL7-->Prompt 工程</h2>
+  <div data-page-node-id="Mr0rvBVXMCACKiwXgRQL6x" class="essence"><b data-page-node-id="9ErvPTM4rkbXybQb5DAgIu"><!--pnid:JuOnuqzDEcIii9EMVfXanQ-->一句话本质：</b><!--pnid:KzfN3twUfux9ndKSch7TYn-->大模型是「概率续写机器」——指令越含糊，它自由发挥的空间越大，越容易一本正经地胡说。Prompt 的本质是<b data-page-node-id="Qb53UtTu2gufkZYaK958F0"><!--pnid:GjQkX6mf08cCq8FdM2JHTF-->约束不确定性</b><!--pnid:m7JWw49jtNbmlNRsRhEtQ5-->。</div>
+  <h3 data-page-node-id="AOEyGzMfLSdyTGZy8NLelI" class="sub"><!--pnid:xC9OGCSYZAmJNNJUvhMUNg-->根本知识</h3>
+  <p data-page-node-id="mPaFqpLf7DlmopWDgzWeqX"><!--pnid:rue6RTFpMRBUG8Hx6fwC4P-->「请你帮我 XX」这种 prompt 没有约束：格式随缘、角度乱飞、事实瞎编。好的 prompt 要指定角色、给示例、限定输出格式、要求一步步推理、明确「不知道就说不知道」。一个可操作的检验方式：对同一任务，写出一版带格式约束和 few-shot 的 prompt，并说清它好在哪。</p>
+  <h3 data-page-node-id="r1YHh3MFi3RBWiNyNzYAlb" class="sub"><!--pnid:HpYoZgrpsmax0aBz8yBqDj-->专业名词</h3>
+  <table data-page-node-id="KatQvopoMTFlbHPXUdTtis">
+    <tr data-page-node-id="iHytyhcX6cUsVFbROBEVA9"><th data-page-node-id="oWbPSvOppXPgDAB4cf2gLK"><!--pnid:cvoPMtrjwZdPMNCibero8c-->任务拆解</th><td data-page-node-id="DJSbxcPjacgheszyslGHWO"><!--pnid:xaC7zVHw2edqRri9jmu4sw-->把「写一篇行业分析报告」拆成：列大纲 → 逐节写 → 检查数据 → 润色。复杂任务拆步后，每步更可控、错误更易定位。</td></tr>
+    <tr data-page-node-id="slJOT6qexcTJkBCkZjS5qB"><th data-page-node-id="HCk96wYxx9iPOpGy58UzeG"><!--pnid:tFfQlzj4BhHs8wHI1IpZ3K-->输出格式约束</th><td data-page-node-id="tPpqj3ZmlDCneIWPKD4SZS"><!--pnid:F87clpbNNQ7b3nI63xP9FI-->明确要求「只输出 JSON，字段为 title/summary，不要解释」，让模型输出能被程序直接解析。结构化输出的基石。</td></tr>
+    <tr data-page-node-id="3mtTTBzZnGBEtP94Zli7Tj"><th data-page-node-id="TqcWEjaSF8fFRFfUnaEfPR"><!--pnid:ACAQF4P60dTebHMuCZSCSq-->Few-shot 示例</th><td data-page-node-id="j5AYt3B107fza6y4oVzr5X"><!--pnid:s2KlvmDowUuybN7Bl0bKPD-->在 prompt 里给 2~5 个「输入 → 理想输出」的例子，让模型照葫芦画瓢。对应 Zero-shot（不给例子）。示例往往比长篇描述更有效。</td></tr>
+    <tr data-page-node-id="xulNmLuN0CVNlyRccS3ZGL"><th data-page-node-id="LNUcqvdTmFOBKbK4uxAouk"><!--pnid:iIxByD5bXdE7G4KoM19sOM-->思维链（Chain of Thought, CoT）</th><td data-page-node-id="d93NrMqrNQoCa38l8BTTnf"><!--pnid:HJSs9N8Z54jGSukpmpeliP-->要求「先写出推理步骤，再给最终答案」。让模型把计算摊开，显著提升数学、逻辑类任务的正确率；也便于检查它哪一步想歪了。</td></tr>
+    <tr data-page-node-id="u4hOcYoQPcO8otKsVqC5D8"><th data-page-node-id="ttbsPjHvGrp06F3DkwhfLu"><!--pnid:XQ67Hp2qZhz9X5msefUtxc-->防幻觉设计</th><td data-page-node-id="8Z0uSaKDYj4RawUA1WN4Q0"><!--pnid:BmGklD9cjEd0512vtVznng-->组合拳：只依据给定材料回答、要求标注出处、不确定时说「不知道」、调低 temperature、用 few-shot 示范「不知道怎么答」。幻觉不可能归零，但可以被约束和检测。</td></tr>
+  </table>
+</section>
+
+<section data-page-node-id="l5vUD6AJtE5LPOrvVYmUgi" id="s4">
+  <h2 data-page-node-id="p6NPuF32XApieDL6mGo83K"><span data-page-node-id="rugtc5d4Nw8dPDgWR43IX9" class="num"><!--pnid:I15S5Kjc03Hv40urRUp9gG-->4</span><!--pnid:Ep52bzjtDWlAoqL8EKS2ky-->RAG（检索增强生成）</h2>
+  <div data-page-node-id="xAr6OGMehbg7KUfP6rZP4r" class="essence"><b data-page-node-id="jODMSCsvG18xiBYyj0t3OS"><!--pnid:7hDZeOvtwEMm42g1oDqWc2-->一句话本质：</b><!--pnid:BBl8WkxnfNGYVGbOWmCm7C-->模型不知道私有的或最新的资料，还会瞎编。RAG 就是让模型「开卷考试」——先从自有文档库里检索出相关内容，塞进 prompt，让它基于材料作答。</div>
+  <h3 data-page-node-id="NQRTAU1eVLwgfpeQ4MzzLE" class="sub"><!--pnid:F6UEDAoHrzhKhW3VGLS4yN-->根本知识</h3>
+  <p data-page-node-id="e2KHsxnliSLeuthsZbcXeR"><!--pnid:vPfbplyjPDqF1IPeOnSEPh-->这是企业 AI 应用中最主流、也最容易出问题的形态。它是一条流水线，每一环出错都会导致答非所问或幻觉。其中的关键能力是：<b data-page-node-id="8cnpZacLJ18cBLhPaiG10w"><!--pnid:YDW4TZX6gNvo1o55kTMh1E-->出现幻觉时，能判断问题出在切分、召回还是提示词</b><!--pnid:SHWRS0rweG2cqV6uPFZojV-->——这三层分不清，反复改 prompt 都是白费力气。</p>
+  <div data-page-node-id="qhKdEirCkXn1WChPRvWXON" class="flow"><span data-page-node-id="QKe4zf4WTxxe6XCb29GrZo"><!--pnid:OjniuKbFaK12jGzEE43myI-->文档解析</span><i data-page-node-id="4CxgNjK4xBCsCqXi04tWb0"><!--pnid:FdNrofvskit76rhAc8aRjs-->→</i><span data-page-node-id="P1UW2nL1iPfAOMWRDZ42hz"><!--pnid:TDMytpwfYHlrgO5ANx4G2d-->文本切分</span><i data-page-node-id="vdA3UZ7naumnjpdDKaPRCs"><!--pnid:ysBQFCw8ppg8L0rdlTpvox-->→</i><span data-page-node-id="DMAPCtLqclB9GqeFA1gBXy"><!--pnid:ZmVZiyG5MyYoRRSl5lfeiY-->Embedding</span><i data-page-node-id="NQbG9lrXRmCt3WkD3yiUIl"><!--pnid:l0QYLHUvlTDBoEsctoAkIr-->→</i><span data-page-node-id="RUHjiBFcE4l76IpMChCpjP"><!--pnid:0JFPG60hp4OVb97aQcqsck-->存入向量库</span><i data-page-node-id="memT5Fx9lz31Wb4ZrPhKxC"><!--pnid:jaqGRS0kdLZrbFzmCmWiv4-->→</i><span data-page-node-id="4flkzBHoBX5rzh7Qz1uJ20"><!--pnid:loVj7k0sFWL31fBLsRcArl-->召回</span><i data-page-node-id="YYa70ScF11N4RVnVU8c9A4"><!--pnid:b8KAZfbR6GHte9oJj18ubo-->→</i><span data-page-node-id="ifXhBkYXPGBtiCr9gRhOqh"><!--pnid:55DFcRJEG7hBS7nfDQOrUX-->重排</span><i data-page-node-id="B4RB89rUiLW7sghdKNxEqp"><!--pnid:N8P8UkSUDIEzdyB5126xPH-->→</i><span data-page-node-id="zLYAsvVQ4kNch0RVOtse8S"><!--pnid:AnIS4XUvb6YyNSDdrpNA9s-->拼 prompt 生成答案</span></div>
+  <h3 data-page-node-id="HRK3k8rHopgbWACSTgQsce" class="sub"><!--pnid:agzAjADNY3SFnLy8DG09mx-->专业名词</h3>
+  <table data-page-node-id="NFucaVyZse05BEEwTPJHYs">
+    <tr data-page-node-id="FbiLKlUM5f1YvuUGgnY0cO"><th data-page-node-id="6hdQKf2zaQWmU4HPViZ87C"><!--pnid:xOw9gvEgqT2oZA6oGCOZQW-->文档解析</th><td data-page-node-id="kyWPZAqPdwoI3v47ZQTSZK"><!--pnid:MNctHHyDtF1mCUhWdouMm9-->把 PDF / Word / 网页 / 扫描件转成可处理的纯文本，还要尽量保留标题、表格、页码等结构。垃圾进 → 垃圾出，这一步是地基。</td></tr>
+    <tr data-page-node-id="MXwZIFCAKAPurjiH9vclvO"><th data-page-node-id="k96dE4RkMJMvRYlazbJB1o"><!--pnid:Cij55tANVpyUUdcB9fRfvk-->文本切分（Chunking）</th><td data-page-node-id="c562LDCjeoeHtd9LefS9oB"><!--pnid:C5S5JGQgnL4fBNB90ebVNG-->把长文档切成小片段：太大塞不进上下文窗口，太小丢失语义。常按字数或段落切，并保留一定<b data-page-node-id="QePvjayHAVHCrNKPlWw2JT"><!--pnid:RmUN4gCz5023G8iPx3ZJED-->重叠（overlap）</b><!--pnid:sL1rGqMwrApYY2mC8wjudK-->防止把一句话拦腰截断。</td></tr>
+    <tr data-page-node-id="ExKbdlZ3Zbfw5ZBsHelXaZ"><th data-page-node-id="OMOGgLVNJfJjjfeXnaxDDB"><!--pnid:DwAXBBud21lmeFztULtAIZ-->Embedding（向量化）</th><td data-page-node-id="AonXvlxTTXmY0Xg0PAkQFT"><!--pnid:pXJYN7cj1iq7BY5AFbX4WJ-->用模型把文本变成一串高维数字（向量）。<b data-page-node-id="TX5vUEEYfhLLMxC3th7ncm"><!--pnid:2iUcoC9QASIW4ZDKU3ypxu-->语义相近的文本，向量距离也近</b><!--pnid:fWz7YGuQ7TeaUc9HLrjOnO-->——这样「意思」就变成了可以计算相似度的数学对象。</td></tr>
+    <tr data-page-node-id="Vhh6tiSLiWsdGhmTJ92qvd"><th data-page-node-id="ili5bhJqXkFBeGPL8h2eg0"><!--pnid:mW27TpwsSiRvjA243n5l83-->向量数据库</th><td data-page-node-id="UXO20OcRs7bRJ3IMFCccm8"><!--pnid:ZDmUteBXxEbWp9TKjpShRK-->专门存向量、并按「相似度」检索的数据库，如 Milvus、Chroma、FAISS、Pinecone。传统数据库查「关键词相等」，向量库查「意思接近」。</td></tr>
+    <tr data-page-node-id="DQAonIytzQgnMwSPKNrujl"><th data-page-node-id="SFywlg1MtnYnfs6JKyhh6b"><!--pnid:n7xglf2xOsrbZiUOwEAfUh-->召回（Retrieval）</th><td data-page-node-id="EUBezHh2FlrERhy8f2EDcW"><!--pnid:fDEZRrkuhV5ll0HuKQrulQ-->把用户问题也转成向量，去库里找最相似的 K 个片段（Top-K）。这一步决定「有没有把对的资料找出来」。</td></tr>
+    <tr data-page-node-id="5vBj0h4tQh3uj0tt3d22DK"><th data-page-node-id="YwwXRSxFhB4isl1SnMbkf7"><!--pnid:q3dHhzLME1vSnB7HwCBZt2-->重排（Rerank）</th><td data-page-node-id="1bTMITptLpuutHb6yspoDz"><!--pnid:D2DKpKQB3NXklKxhbIsgfS-->召回快但粗糙，重排用更强的模型对候选片段二次打分排序，把最相关的顶到前面。是「找得到」到「找得准」的关键一步。</td></tr>
+    <tr data-page-node-id="if2em7pxI3Ohb0mfXSDiLn"><th data-page-node-id="L5fgok3Kb8TNmTcXckQ9kU"><!--pnid:XB1y8vsGHbWwYEO5OXENBo-->答案生成</th><td data-page-node-id="A7ngDoVLtNmnL3K09L65At"><!--pnid:9jDi3PQOMeydaiyj6OCXX0-->把「用户问题 + 检索到的片段」拼成 prompt，让模型基于材料回答并给出引用出处。</td></tr>
+  </table>
+  <div data-page-node-id="9qlFuNr2bhUTrR1ML2IsLM" class="warn"><!--pnid:a8sWeiYteSUZi9FCHbOnzr-->⚠️ 幻觉排查三层法：<br data-page-node-id="Ad7L60GL7eVQGfXWixz2gs"><!--pnid:E0pyVCcJxZuo1tX1y4HnDN-->
+    ① <b data-page-node-id="AKmz8Gx0przV0oxZ1pZs5U"><!--pnid:9I75uNm0bZrYEqCtYYbbRL-->切分问题</b><!--pnid:SJ0U6E8FuP9nrw5mYJ6isf-->——原文被切丢了、切碎了，库里根本没有答案；<br data-page-node-id="lZOwhR4EfbPzXPrG4z6MS1"><!--pnid:FnuHq7oxdIL6XWulVaD45O-->
+    ② <b data-page-node-id="8mbZnD8h9tSTQng13XPXk0"><!--pnid:dvPts8BUf1a2qh56s0WRtw-->召回问题</b><!--pnid:zqKNBlY6q7oBaOsm18b0tk-->——库里有，但没检索出来（embedding 模型不合适 / Top-K 太小 / 没重排）；<br data-page-node-id="kL3QROvVL1wjmVIp9T4m2T"><!--pnid:ZMlwI9kPuKYsDXSJxr3kMG-->
+    ③ <b data-page-node-id="16HwAwAlav5l08DpqaQQXA"><!--pnid:zEh0a1QQKxOdPDXBOZLKoK-->提示词问题</b><!--pnid:keuRhDmnNlSuZ1NdlJrm4a-->——材料给了，但 prompt 没约束住模型，它自己发挥了。<br data-page-node-id="nvWBRzwrodcjuHeu59LA0Z"><!--pnid:I0gWaAcEhAP3HpZqfKeYxv-->
+    先定位是哪一层，再动手改，避免在错误的环节反复试错。</div>
+</section>
+
+<section data-page-node-id="B1Bu8R5NOK4NGP1bPc9KCW" id="s5">
+  <h2 data-page-node-id="NOS0kTkT4zKKHmohnsA4v5"><span data-page-node-id="AIBOMSlr4Y0xRj3xWhivG2" class="num"><!--pnid:SF92mgewv6el9Rc43Zi5bn-->5</span><!--pnid:fj0SashD9B7snromrx4UPs-->工程能力（从 demo 到上线）</h2>
+  <div data-page-node-id="8MtuHqP3iridakg0a0YwT6" class="essence"><b data-page-node-id="VB1DwOz2Ft5JPceL3tpsE4"><!--pnid:xblG0QBZUyPaOfd2o4FKW1-->一句话本质：</b><!--pnid:bAFMXdopiuJILNncjbsCMk-->「在本机能跑」和「能被稳定使用」之间隔着十万八千里。把模型封装成接口、别人照着 README 就能部署起来，才算把链路真正闭合。</div>
+  <h3 data-page-node-id="fzJvLoNBlthXX8lG9YMtu1" class="sub"><!--pnid:sISDRWk3ZhY3gozu65PrRS-->根本知识</h3>
+  <p data-page-node-id="pihHIIJM956PKRBuhzIaA4"><!--pnid:79sFSbIL9XPoUzjzccmBAL-->demo 是单机的、手动的、崩了就算了；上线是多人的、自动的、要监控要回滚的。于是需要 Web 框架把模型包成接口，需要数据库存业务数据，需要缓存提速，需要容器化保证环境一致。</p>
+  <h3 data-page-node-id="DjjYOUusZ0vzR49l2lPqF2" class="sub"><!--pnid:PROoRstaN9u9luSpyC1byZ-->专业名词</h3>
+  <table data-page-node-id="XCl1sIpEvzDUVsNkXjIJST">
+    <tr data-page-node-id="gImpB8iVhT3stzkdOsLc5L"><th data-page-node-id="QfWIyLKqrayI2nxVLvTY8v"><!--pnid:2nF3rggafSykaOVRqX0EX0-->FastAPI / Flask</th><td data-page-node-id="LwVsnB47ndGSFXZxOgQoqj"><!--pnid:6hGsZy0XVMAWWs7jbLAzSn-->Python 的两大 Web 框架：Flask 轻量灵活，FastAPI 现代、自带异步和接口文档，目前做 AI 接口更流行。Spring Boot 是 Java 生态的同类选择。</td></tr>
+    <tr data-page-node-id="GbbE0TeDnwlOSGKp9BcoG4"><th data-page-node-id="wlAStxPn3KLzEPmlJrpxRC"><!--pnid:F6GhmbUgpebmAbty0jqLri-->MySQL</th><td data-page-node-id="7PUgDpfhlcpFtyx4ONySvI"><!--pnid:iFEgNU5ciwXLmCKX6ODwDk-->关系型数据库：用表格存结构化数据（用户、订单、对话记录），支持 SQL 查询和事务。适合「必须准确持久化」的数据。</td></tr>
+    <tr data-page-node-id="0GShwimtBF8FpKI5ii1eOl"><th data-page-node-id="Jd2zrknfNT79rqjT9gFyxJ"><!--pnid:JvBcILhjsFaP4G9msRT8I9-->Redis</th><td data-page-node-id="jOFa2PGt5hAph2iHNpczea"><!--pnid:di1kvWHrg0ylpTXY4Vb9By-->内存数据库：速度极快，常用于缓存模型结果、存会话状态、做限流和队列。数据可丢失场景用它换性能。</td></tr>
+    <tr data-page-node-id="9Dp4mZVeU54Ha9NUp0RPAp"><th data-page-node-id="FLGy9rOeMOib698Lc0tBbh"><!--pnid:SyDUcx8vFClvVDRUsRKqWa-->Docker</th><td data-page-node-id="GppQ8IL2mVkShe71Wr8mrM"><!--pnid:hqNXKk7fx2bHtK7PzfArWh-->容器化：把「应用 + 运行环境 + 依赖」打包成一个镜像，做到「我这儿能跑，你那儿也能跑」，一键部署、版本可回滚。</td></tr>
+    <tr data-page-node-id="wDG6IDbxpOec51EKfe68xU"><th data-page-node-id="bUbYlYDvpbTCyG7SxJg2Wn"><!--pnid:KwUD2IryN94yVqG3pA3sVX-->README / 部署 / 回滚</th><td data-page-node-id="5lm5HjGVEjeXZDLxMd4pHo"><!--pnid:diVgUD5xwy2FvEx7S0hiqJ-->README 是让别人照着跑的说明书；部署是发布到服务器；排查是看日志定位问题；回滚是出故障时切回上一个可用版本。<b data-page-node-id="OhWrhh3EgBoMHDs50ZifZb"><!--pnid:uH3mqbEe3ute0zQogFcSvS-->上线的完整含义</b><!--pnid:4wOCsOPrKY6A4bOFhG1okv-->：别人能部署、出错能排查、挂了能回滚。</td></tr>
+  </table>
+</section>
+
+<section data-page-node-id="2cHPHdAPWZMaIgLxFUyOu9" id="s6">
+  <h2 data-page-node-id="cSucAj9KVVOFZODBFVpD5G"><span data-page-node-id="bdoytVStJKTKtNNflpb5F8" class="num"><!--pnid:cK3KVdwxlkpBJ4CHeROHtw-->6</span><!--pnid:uPPQK5pZMvz3aqk2MVc7Cs-->把基本功串成一个项目</h2>
+  <div data-page-node-id="XEH8zHjlq7RZWPGsWByvHk" class="essence"><b data-page-node-id="A2vBcyS3YzbtdTBBNbHHLu"><!--pnid:ugGgEdooK1fImOkTbDuWbQ-->一句话本质：</b><!--pnid:4j1AHNz3Db84azUWtUsZ45-->项目不是「跑通了什么」，而是「说得清为什么这么做、踩过什么坑」。它是检验基本功有没有被真正串起来的方式。</div>
+  <p data-page-node-id="2r46KrTwbtONHfx68KKGSi"><!--pnid:OUI8DPfaKZWoDYVsyLZe4o-->别贪大：先做链路完整的小工具（例如把一份文档变成可问答的助手），再挑战复杂系统。一个链路完整、问题可复现的项目，胜过十个只停在演示阶段的 demo。</p>
+  <table data-page-node-id="zNBuh2wAdhC7lbPr2r0O0d">
+    <tr data-page-node-id="4KROV7oR5k0VtzqBWA6hWk"><th data-page-node-id="2qhrRP3Y6aZGxtjKiLETje"><!--pnid:whrd12F9PjD5KxQwIhEKf7-->技术选型</th><td data-page-node-id="P9BAM2IDZwPiCaNrKjz74d"><!--pnid:MiIukjOudnwvcQTzEZDo34-->为什么用 FastAPI 不用 Flask？为什么选这个 embedding 模型？为什么用向量库不用关键词搜索？——每一项选择都有取舍，能说清取舍才说明理解到了原理层。</td></tr>
+    <tr data-page-node-id="AOc6gFOEINOCVRZApkeLSz"><th data-page-node-id="BZMOluFhkQxDb41iuxSftB"><!--pnid:a7LeE1vTGm2LQkcEUlg8dv-->踩坑</th><td data-page-node-id="vcLtErL1S3NPRTMrAqer1M"><!--pnid:DwXEJBbIPGjs82VuNlg95w-->真实做项目才会遇到的坑：文档解析乱码、切分丢语义、召回不准、token 超支、并发超时。能具体讲出坑和解法，是基本功是否扎实的最直接证据。</td></tr>
+  </table>
+</section>
+
+<section data-page-node-id="9AXUEjwVAd2hpgUyXpPKty" id="s7">
+  <h2 data-page-node-id="7rq71Af4VbTrZcIeBnw0lW"><span data-page-node-id="26NKvfqeBbS1cdl1aH7JSi" class="num"><!--pnid:VZ3LVHhew4nqkaiSCE5Oi8-->7</span><!--pnid:hyIMKbMkfy7jRSGemvMd46-->进阶能力一：微调（Fine-tuning）</h2>
+  <div data-page-node-id="RAQsRR1EFHy0WQPlC9Leud" class="essence"><b data-page-node-id="w1TqcQM3orf6wSeksAqH75"><!--pnid:iDLs7LNIXueMJDvfNemzbt-->一句话本质：</b><!--pnid:kJlJGnOYH4vPox4g162lKC-->RAG 是给模型「外挂知识」，微调是「改造模型本身的行为」。大多数场景 RAG 够用且便宜；先搞清楚什么时候微调才值得花这个钱。</div>
+  <h3 data-page-node-id="lOEV8DnbtzoUjWsfv0zHaJ" class="sub"><!--pnid:ZCXsHlA02SP56KGJMbvcYX-->根本知识</h3>
+  <p data-page-node-id="JsJcVZnM72HoBsi39SUGDb"><!--pnid:cWjnDdY71raDfuSiWCYmZe-->微调适合：固定输出格式和风格、教会领域术语和特殊指令、压缩 prompt 长度。不适合：注入不断更新的知识（用 RAG）、数据太少或没有标注。常见的误解是把微调说成「训练一个大模型」——从零预训练成本以千万计；通常说的微调，是在已有底座上做小幅度调整。</p>
+  <h3 data-page-node-id="wCf5OCYxWtiFDWBtgsM6X7" class="sub"><!--pnid:34tmfIB13MhFmYhnr0YtbG-->专业名词</h3>
+  <table data-page-node-id="XAq5Qvh0c4Q3M6BOohfYxE">
+    <tr data-page-node-id="TUCrcJgd5Or0XwL2N24nIw"><th data-page-node-id="6ldzoCejnWGNHbrYI5vtMA"><!--pnid:mXz859TAy5chuaEKkqgZK1-->SFT（监督微调）</th><td data-page-node-id="e3b1fik3NfOPywMiV89I61"><!--pnid:Ef0KSlgZnowSV74sVCrBRO-->Supervised Fine-Tuning：准备大量「指令 → 理想回答」的数据对，监督式训练，教模型按期望的方式说话和做事。</td></tr>
+    <tr data-page-node-id="5dv1xbEJwmHVj0EYipwd4Z"><th data-page-node-id="dc64jyf27h5rumzXOBsOXi"><!--pnid:y4PR3hPMfw9zdIo9ECnR2H-->LoRA（低秩适配）</th><td data-page-node-id="BcLDajYoOdoO21FRYb5QQz"><!--pnid:S6LFPB5ovAbY6jegpGms69-->主流低成本微调法：冻结原模型绝大部分参数，只训练少量附加的低秩矩阵。显存和花费可降低一个数量级，单卡就能玩，效果接近全量微调。</td></tr>
+    <tr data-page-node-id="MTVSVapL21YbalQ0t6Och5"><th data-page-node-id="Y0iFVsaUNutfMwHFW3saOm"><!--pnid:PhAJod8PQtnYBTILaEG4yk-->数据集格式</th><td data-page-node-id="nmZ2DAxdf7o8K5cKrNUPu2"><!--pnid:TcIfq7k5EBLkSCagx6iKV5-->通常是 JSONL（每行一条样本），字段如 <code data-page-node-id="SBkKybC0y7qCH8u2o4TFUD" data-pnid-children="Eq0r2YPptvPSBPGnXYxhYy">instruction</code><!--pnid:KQqvQNEaSlsup1yMtknpJ7-->（指令）、<code data-page-node-id="ArEG3UwvHS6i6ejlNMD70U" data-pnid-children="pV6CZ7SLoGtlUlxva0PHDd">input</code><!--pnid:W6NlPE0J2Kx7BlCQo2knfg-->（输入）、<code data-page-node-id="SqxGj3RfvdPPqgzFc1VHwC" data-pnid-children="Ty3nLx6YQRCu7DamTUsVWD">output</code><!--pnid:RAhFdNTUVHHpnIFoqkYCwS-->（期望输出），常见格式有 Alpaca、ShareGPT。数据质量比数量更重要。</td></tr>
+  </table>
+</section>
+
+<section data-page-node-id="mDwXLvj1dHNnwybZXMBafb" id="s8">
+  <h2 data-page-node-id="pahMJ6HCvAzLufIrrbt7A8"><span data-page-node-id="iaE8h8sK7AQW3KkBPMraTN" class="num"><!--pnid:BerzaN8Lx8x3aoodUDTNSK-->8</span><!--pnid:ySdZoEAMvfmx0Xxim5FQh5-->进阶能力二：Agent（智能体）</h2>
+  <div data-page-node-id="MtoqVexEqlnEsjFTdkR90y" class="essence"><b data-page-node-id="tTN7O7i4rUs2fcysRg1vsM"><!--pnid:SbaQVWKWWuVUm0aKcb6A94-->一句话本质：</b><!--pnid:aMvTlK4vueokyHVrIQ4Xy6-->普通大模型是「问一句答一句」；Agent 是「给个目标，它自己规划、调用工具、循环执行直到完成」——模型当大脑，工具当手脚。</div>
+  <h3 data-page-node-id="FMDBZFnpi6DZrPYXMa96VV" class="sub"><!--pnid:DOCpWjCxHEmEbMzHGvvzzD-->根本知识</h3>
+  <p data-page-node-id="3jSH1SA1AnLW0sLjGhlwAE"><!--pnid:LgSZYmcTJr8MW5jkFOZqvW-->缺少这四个机制，做出来的只是个「会转圈的聊天框——看起来在思考，实际上在空转」。Agent 的核心循环是 ReAct：<b data-page-node-id="sgD7DTHHjx88Jz0sJUA5tT"><!--pnid:5qtMxHl3J7GmAhtxsYaGnn-->思考 → 行动（调工具）→ 观察结果 → 再思考</b><!--pnid:bFRuLkVQmWRHehbYCfuLrb-->，直到任务完成或判定失败。</p>
+  <h3 data-page-node-id="7rNKOhoyGSXwwrSnHjJ2AV" class="sub"><!--pnid:SVZvQPArM1NoJyvy9kKOcZ-->专业名词</h3>
+  <table data-page-node-id="5l8yRIXxNk4bQOF8Emmu0R">
+    <tr data-page-node-id="8tzHwXhEiKkr2jVuFerMak"><th data-page-node-id="uGa8L5h4fXjIwFBy9XnKek"><!--pnid:rVBGKsKBOIdlhgGJOdSpUW-->工具调用（Function Calling）</th><td data-page-node-id="M3GJdQhJP3ULQBBjG6byrl"><!--pnid:OEI7O9blTSaB4DMWORmKSd-->模型不直接执行操作，而是输出结构化的调用请求（调哪个函数、传什么参数），由业务程序执行查数据库、搜索、发邮件等真实动作，再把结果喂回模型。</td></tr>
+    <tr data-page-node-id="H1m5qPFaSDrUMRzryvx1Re"><th data-page-node-id="wTFa9CEGReGNOE1GXr5iRx"><!--pnid:0QVFeIBwiSKqvzCZlJH4i1-->任务规划</th><td data-page-node-id="yTBlGNOniZT5iPO1BVqsGC"><!--pnid:i1u7rDD7BiTqPxe6Ss8KCy-->把大目标拆成子任务序列并决定先后，例如「订机票」拆成查航班 → 比价 → 选座 → 下单。规划能力决定 Agent 能不能干复杂的活。</td></tr>
+    <tr data-page-node-id="ASir5u3Fr9TvhFFPgOSjoh"><th data-page-node-id="858zJv7aF86qxBwZnZHtr9"><!--pnid:gxlDDIBNDm8yPTSTHHdHZ4-->记忆机制</th><td data-page-node-id="IiyH7Vlr6IgbCDUz5OiqFd"><!--pnid:yCjwVU51NgOVl4Hai7yT5y-->短期记忆 = 上下文窗口里的对话历史；长期记忆 = 把历史存进向量库，需要时检索回来。没有记忆的 Agent 每次都「失忆」。</td></tr>
+    <tr data-page-node-id="lmZBNtZdw7mGD05U8flY3i"><th data-page-node-id="tCqAjS4kTSbu5ITSV9pyFD"><!--pnid:nn32uEU6STfk0mvAwhFztD-->失败重试</th><td data-page-node-id="dvaBIKDjgZD64m9Pdtb64w"><!--pnid:706Dkzos4ItLoezfBN1nGE-->工具调用会失败（网络错、参数错、限流）。捕获异常后换参数重试、走备用路径或向用户澄清——这是 Agent 从「玩具」到「可用」的关键。</td></tr>
+  </table>
+</section>
+
+<section data-page-node-id="vPbXqqL5lp9BtagZZV29ep" id="s9">
+  <h2 data-page-node-id="4uWyYTepJUDfmHY9fH84fo"><span data-page-node-id="rZXaISCOezxIDSoKAHdQaN" class="num"><!--pnid:zyk4Bj9UDUBcLrqxmBnNQQ-->9</span><!--pnid:GYbNlshFrZ8Kf1eD4NS0V4-->进阶能力三：评测（Evaluation）</h2>
+  <div data-page-node-id="idls4JyLPUB3DYNUBi4Ubs" class="essence"><b data-page-node-id="1LNzpD4B59dcYMjJc91qAF"><!--pnid:zmEjmPfGHCmvDZJjw9QS53-->一句话本质：</b><!--pnid:pKPMBohdEpdXeo2ijANatw-->「感觉变好了」不是变好了。AI 应用必须像做实验一样：固定评估集，每次改动跑出前后对比数字，用数据说话。</div>
+  <h3 data-page-node-id="IQovJoBNoL3TRa8UIOy5Bd" class="sub"><!--pnid:8kGBIr7EvXJ3bApsVceg2n-->根本知识</h3>
+  <p data-page-node-id="TADV3jZJBFTeMFvvncwPJf"><!--pnid:danEEezFtCdunES3Is2Qkz-->「没有评估集，所有『感觉变好了』都无从验证」是这一领域最实在的忠告，也是最常见的翻车点。评测要覆盖四个维度，且每次改 prompt、换模型、调 RAG 参数，都要在同一套评估集上重跑对比。</p>
+  <h3 data-page-node-id="09nn7qIkDcpa8zzli9tdE2" class="sub"><!--pnid:ktslnRQqvl7rPLQ1Akn36M-->评估四维度与名词</h3>
+  <table data-page-node-id="gAlDRI6tXiU7UXLhdWBvRm">
+    <tr data-page-node-id="mokFB16TUaJNgUMqHPhKsE"><th data-page-node-id="rcEaKUO0SKwqAqa106rccu"><!--pnid:0xBzxOKmjQB3NXInsFu2lx-->准确率</th><td data-page-node-id="rGrw8mFcjq9VfwGDV9j5HV"><!--pnid:jdYa8G48WKeGx4Z80yuiAm-->答案对不对：可用标准答案比对、人工打分，或用更强的模型当裁判（LLM-as-a-Judge）。</td></tr>
+    <tr data-page-node-id="oYQZcJJtQxWTWaPxx5bzO4"><th data-page-node-id="bqhpqgeP8C2bVsqqDmQmHl"><!--pnid:MBGTd3yFB1MRum5JHi3ako-->稳定性</th><td data-page-node-id="XtGtacI0PJ3b1RaDVRzZwZ"><!--pnid:uADECLf6DQnmgzgZimMoaf-->同一输入多次运行，结果是否一致；边界输入、异常输入会不会崩。temperature 越高越要测。</td></tr>
+    <tr data-page-node-id="R4th47KSiahf9ahCgt1QiI"><th data-page-node-id="QxkIQ6r4USVH6h6Rp4lZpl"><!--pnid:Rq8qJJJIzxU0aENI1xHlRH-->成本</th><td data-page-node-id="hl2dz9emxKkGhIPGO2oyZX"><!--pnid:tBgQDZNGhbN91mHVuk7pM9-->每次调用的平均 token 花费。优化 prompt、缓存、换便宜模型都要用成本数字验证。</td></tr>
+    <tr data-page-node-id="c9AW6t5JMFIyPLwbn9lVVc"><th data-page-node-id="aDnzcKP8MtNQDpp0Q7iHgD"><!--pnid:SHoRJELcRn1oOVRMcKG8OT-->响应速度</th><td data-page-node-id="4pvweBTsWCzxmdMiNY1axQ"><!--pnid:SnuarZ8VDDyUrjN2XW1M4q-->首 token 延迟和整体耗时。流式输出改善体感，缓存和并发优化改善实际速度。</td></tr>
+    <tr data-page-node-id="ymw8atSNhbfgoGfmO8QaDS"><th data-page-node-id="hqZgypbpdfONJNVt3oertz"><!--pnid:AJiGbGRLUGX1xI1eGoRwbe-->评估集（Eval Set）</th><td data-page-node-id="fszJZXPc0Dcp4rafHI39PF"><!--pnid:fE3H3RISbAk5teiryS3GlR-->预先准备的一批测试用例 + 标准答案/评分标准。它是所有「优化」的标尺——没有它，改了什么、好没好，全凭感觉。</td></tr>
+  </table>
+</section>
+
+<section data-page-node-id="GDUNkGD5DVyyMoCePCDzsg" id="s10">
+  <h2 data-page-node-id="aFBzwhMoHg2nNhnYNhgRCQ"><span data-page-node-id="jas2VjezO6KYvqMhmPzW7O" class="num"><!--pnid:KnAwcFYjypqqx9AiQp3C4B-->✓</span><!--pnid:GlhU4k9FQeBTcX2JVcnaY8-->一条学习路径</h2>
+  <div data-page-node-id="nOnNCZXnicKh0zm1Ausgdx" class="flow"><span data-page-node-id="BlUSzN3SGUBbV8dhCKvpKr"><!--pnid:1L2WRtcteHZCGYc7zqSoju-->① Python 写一个能跑的 HTTP 接口</span><i data-page-node-id="sIq4wY0AxcEBQOTSvENEEt"><!--pnid:IgeI8gJNy80kD0lQZoBpjO-->→</i><span data-page-node-id="Fi22cUPN5kVElMB52xxK5O"><!--pnid:gbjElLTDLmfiecaWnrMgv5-->② 调通大模型 API，会算 token 成本</span><i data-page-node-id="qZ1LmEigx53WWmgA9BoS3I"><!--pnid:utkY6SZ6BW8xmyzIX2S5nV-->→</i><span data-page-node-id="lq76vOg5GIWiggS2vyr6mQ"><!--pnid:XG9BcClUSZ1yy8WGm7QGCA-->③ 练 Prompt：格式约束 + few-shot</span><i data-page-node-id="tDJBN7Oixl308U0NS4i7y5"><!--pnid:dRBByebf5cAXAOXuHxB1J0-->→</i><span data-page-node-id="taLbieiodM4ugTFmVcM8yi"><!--pnid:2rbAk8B86XSLb0OHxt1bZ4-->④ 做 RAG，学会幻觉三层排查</span><i data-page-node-id="Mu63VbZHqwaW2b34q9BjYx"><!--pnid:Mj60V6EI9vtoFCVuKq5r7f-->→</i><span data-page-node-id="lqi07uSmXl1SvG02t47Njy"><!--pnid:MWWuFwmk63kI7ZV9NbJ9QU-->⑤ Docker 部署 + README</span><i data-page-node-id="8hUfj4hqvZUMA7Od3Ir8vB"><!--pnid:ePkAFulXnwbrxvxDSKcpJ8-->→</i><span data-page-node-id="JZI5Qq91QEKODDonD3Vriz"><!--pnid:0A1nmL98GxRCYUTVNwMv8d-->⑥ 打磨一个能讲透的项目</span></div>
+  <p data-page-node-id="V1e2Va4zpWh7GZIIFe0iKK"><!--pnid:Bi2g6el0vNMZl4LW6CLgSX-->掌握基本功之后，再按 <b data-page-node-id="caGYAX5ht5NDq6lypwxXiP"><!--pnid:inAl5Es0pvj4KfaVrY46A1-->微调 → Agent → 评测</b><!--pnid:E1lgPy3PPsiz6Qsz96uDdN--> 的顺序加深。每一步都可以用前文的实践标准自测：能独立做到，才算真正掌握，而不只停留在「了解」。</p>
+  <div data-page-node-id="HYd5lEjKSxqgWlcG09Vwqu" class="tip"><!--pnid:Xt9urzgrnfzUUnz4MhzCJ0-->🎯 一句话收束：<b data-page-node-id="FigXf60lczdlxLCRtPUAc9"><!--pnid:Ta2wM6JR8wrFhR1HRFcdwA-->基本功决定一条应用链路能不能跑起来，微调、Agent 与评测决定它能走多远，而评估集决定每次改动究竟是不是在变好。</b></div>
+</section>
+
+<footer data-page-node-id="yg0t9ReXaB8K8Boy0KyuLl"><!--pnid:dWxXw1uyYZkTKKRuc5ssDU-->大模型应用开发的基本功 · 知识体系梳理</footer>
+</main>
+</div>
+</div>
+</body>
+</html>
